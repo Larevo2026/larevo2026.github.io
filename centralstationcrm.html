@@ -1,0 +1,1013 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CentralStationCRM im Praxistest 2026 – CRM für kleine Unternehmen | LAREVO</title>
+<meta name="description" content="CentralStationCRM im LAREVO-Praxistest: einfache Kundenverwaltung, Aufgaben, Angebote und Verkaufschancen. Funktionen, Preise, Vorteile und Nachteile im Überblick.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://larevo2026.github.io/centralstationcrm.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="CentralStationCRM im Praxistest – CRM für kleine Unternehmen">
+<meta property="og:description" content="Kunden organisieren, Angebote verfolgen und Verkaufschancen im Blick behalten. Unser Praxistest mit Preisen, Vorteilen und Nachteilen.">
+<meta property="og:url" content="https://larevo2026.github.io/centralstationcrm.html">
+<meta property="og:site_name" content="LAREVO">
+
+<style>
+:root {
+  --navy:#101d2a;
+  --ink:#1a2b38;
+  --muted:#667580;
+  --cream:#f8f6f1;
+  --mint:#e5f2ed;
+  --teal:#087e78;
+  --line:#e7e7e3;
+  --gold:#dfb77e;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--ink);
+  background:white;
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.65;
+}
+a{color:inherit}
+a:focus-visible{
+  outline:3px solid var(--teal);
+  outline-offset:4px;
+}
+.wrap{max-width:1220px;margin:auto;padding:0 32px}
+.top{
+  background:var(--navy);
+  color:white;
+  text-align:center;
+  padding:9px 16px;
+  font-size:12px;
+  letter-spacing:.13em;
+}
+.nav{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  min-height:92px;
+  gap:20px;
+}
+.logo{
+  text-decoration:none;
+  font-size:29px;
+  letter-spacing:.25em;
+  font-weight:900;
+  color:var(--navy);
+}
+.links{
+  display:flex;
+  gap:25px;
+  align-items:center;
+  font-size:14px;
+  font-weight:700;
+}
+.links a{text-decoration:none}
+.links a:hover{color:var(--teal)}
+.pill{
+  background:var(--navy);
+  color:white!important;
+  padding:13px 19px;
+  border-radius:7px;
+}
+.hero{background:var(--cream);padding:75px 0}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:55px;
+  align-items:center;
+}
+.eyebrow{
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:.18em;
+  color:var(--teal);
+  font-weight:800;
+}
+.hero h1{
+  font-size:clamp(38px,4.8vw,65px);
+  line-height:1.1;
+  letter-spacing:-.05em;
+  margin:18px 0 25px;
+  color:var(--navy);
+}
+.hero h1 em{
+  color:var(--teal);
+  font-family:Georgia,serif;
+  font-weight:400;
+}
+.lead{font-size:19px;color:#566978}
+.buttons{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin:30px 0 14px;
+}
+.btn{
+  display:inline-block;
+  background:var(--teal);
+  color:white;
+  text-decoration:none;
+  font-weight:800;
+  border-radius:7px;
+  padding:16px 22px;
+  transition:transform .2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn.outline{
+  background:white;
+  color:var(--navy);
+  border:1px solid #d5dcd8;
+}
+.small{font-size:12px;color:var(--muted)}
+.tag{
+  display:inline-block;
+  border:1px solid #d9e2dc;
+  border-radius:30px;
+  padding:6px 12px;
+  font-size:12px;
+  color:#52665e;
+  font-weight:700;
+  margin:6px 6px 0 0;
+}
+.visual{
+  background:#bdd9cd;
+  border-radius:18px;
+  padding:27px;
+  box-shadow:0 22px 50px #172b2920;
+}
+.dashboard{
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+}
+.dashboard-head{
+  background:var(--navy);
+  color:white;
+  padding:15px 20px;
+  font-size:14px;
+  font-weight:700;
+}
+.dashboard-body{padding:22px}
+.dashboard-body h3{margin:0 0 5px}
+.dashboard-label{
+  font-size:12px;
+  color:var(--muted);
+}
+.metrics{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin:20px 0;
+}
+.metric{
+  background:var(--mint);
+  border-radius:9px;
+  padding:15px;
+}
+.metric strong{
+  display:block;
+  color:var(--teal);
+  font-size:25px;
+}
+.pipeline{
+  display:flex;
+  flex-wrap:wrap;
+  gap:5px;
+  margin:18px 0;
+}
+.pipeline span{
+  flex:1;
+  padding:8px;
+  background:#e9eeeb;
+  text-align:center;
+  font-size:11px;
+  font-weight:700;
+  border-radius:4px;
+}
+.pipeline span.active{
+  background:var(--teal);
+  color:white;
+}
+.task{
+  border:1px solid var(--line);
+  padding:13px;
+  border-radius:8px;
+  font-size:13px;
+}
+.visual-cap{
+  font-size:11px;
+  margin-top:14px;
+  color:#35574e;
+}
+.section{padding:75px 0}
+.section.alt{background:#f7f9f7}
+.section h2{
+  font-size:clamp(29px,3.3vw,44px);
+  line-height:1.17;
+  letter-spacing:-.04em;
+  color:var(--navy);
+  margin:12px 0 17px;
+}
+.intro{
+  max-width:790px;
+  color:var(--muted);
+  font-size:17px;
+}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  margin-top:34px;
+}
+.card{
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:27px;
+  background:white;
+}
+.card .ico{
+  width:48px;
+  height:48px;
+  display:grid;
+  place-items:center;
+  background:var(--mint);
+  border-radius:12px;
+  font-size:24px;
+  color:var(--teal);
+}
+.card h3{
+  font-size:19px;
+  margin:19px 0 8px;
+  color:var(--navy);
+}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.split{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+  margin-top:28px;
+}
+.panel{
+  padding:30px;
+  border-radius:14px;
+  background:var(--mint);
+}
+.panel.white{background:var(--cream)}
+.panel h3{margin-top:0;font-size:22px}
+.panel ul{padding-left:21px;margin-bottom:0}
+.panel li{margin:10px 0}
+.notice{
+  border-left:4px solid var(--teal);
+  padding:17px 20px;
+  background:#f2f8f5;
+  color:#455966;
+  margin-top:28px;
+}
+.test-step{
+  display:grid;
+  grid-template-columns:42px 1fr;
+  gap:18px;
+  padding:20px 0;
+  border-bottom:1px solid var(--line);
+}
+.step-number{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:var(--mint);
+  color:var(--teal);
+  font-weight:800;
+}
+.test-step h3{margin:0 0 6px}
+.test-step p{margin:0;color:var(--muted)}
+.table-scroll{overflow-x:auto;margin-top:30px}
+table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:540px;
+  background:white;
+}
+th,td{
+  padding:17px 15px;
+  text-align:left;
+  border-bottom:1px solid var(--line);
+}
+th{background:var(--navy);color:white;font-size:14px}
+td{font-size:15px}
+td:last-child{font-weight:800;color:var(--teal)}
+tbody tr:hover{background:#f4f8f6}
+.price-note{font-size:13px;color:var(--muted)}
+.faq{max-width:900px;margin-top:25px}
+.faq details{
+  border-bottom:1px solid var(--line);
+  padding:19px 0;
+}
+.faq summary{font-weight:800;cursor:pointer}
+.faq p{color:var(--muted)}
+.cta{
+  background:var(--navy);
+  color:white;
+  padding:65px 0;
+  text-align:center;
+}
+.cta h2{
+  font-size:clamp(30px,3.8vw,45px);
+  line-height:1.2;
+  margin:15px auto;
+  max-width:750px;
+}
+.cta p{color:#c7d3d6;max-width:680px;margin:0 auto 25px}
+.cta .eyebrow{color:#8cdbcc}
+.cta .small{color:#c6d4d7;margin-top:13px}
+.footer{
+  padding:35px 0;
+  background:#0c1721;
+  color:#c2cbd1;
+  font-size:13px;
+}
+.footer-flex{
+  display:flex;
+  justify-content:space-between;
+  gap:18px;
+  flex-wrap:wrap;
+}
+.footer a{color:white}
+@media(max-width:850px){
+  .hero-grid,.split{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr 1fr}
+  .hero{padding:55px 0}
+  .links{gap:12px;font-size:12px;flex-wrap:wrap}
+  .section{padding:55px 0}
+  .visual{max-width:600px}
+}
+@media(max-width:580px){
+  .wrap{padding:0 19px}
+  .nav{min-height:75px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
+  .logo{font-size:23px}
+  .hero h1{font-size:39px}
+  .cards{grid-template-columns:1fr}
+  .panel{padding:23px}
+  .buttons{display:block}
+  .btn{display:block;text-align:center;margin-bottom:10px}
+  .visual{padding:15px}
+  .dashboard-body{padding:15px}
+  .metric strong{font-size:21px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="top">
+LAREVO / ENTDECKEN · VERGLEICHEN · BEWUSST ENTSCHEIDEN
+</div>
+
+<header class="wrap nav">
+<a class="logo" href="index.html">LAREVO</a>
+<nav class="links" aria-label="Hauptnavigation">
+<a href="index.html#kategorien">Kategorien</a>
+<a href="#praxistest">Praxistest</a>
+<a href="#preise">Preise</a>
+<a href="#einschaetzung">Unsere Einschätzung</a>
+<a class="pill" href="index.html#kontakt">Kontakt</a>
+</nav>
+</header>
+
+<main>
+
+<section class="hero">
+<div class="wrap hero-grid">
+
+<div>
+<div class="eyebrow">Software &amp; KI / CRM im Praxistest</div>
+
+<h1>Kunden verwalten.<br>
+<em>Verkaufschancen im Blick behalten.</em></h1>
+
+<p class="lead">
+CentralStationCRM ist eine CRM-Software für kleine Unternehmen,
+Selbstständige und Vertriebsteams. Sie hilft dabei, Kundenkontakte,
+Gespräche, Aufgaben und potenzielle Aufträge zentral zu organisieren.
+</p>
+
+<p>
+Wir haben CentralStationCRM selbst anhand eines typischen
+betrieblichen Geschäftsablaufs ausprobiert.
+Hier findest du unsere Erfahrungen, die wichtigsten Funktionen,
+aktuelle Preise und eine Einschätzung, für wen sich die Software eignet.
+</p>
+
+<div class="buttons">
+<a class="btn"
+href="https://centralstationcrm.de/?ref=DkiZQMIieDbsmmZgn70W&amp;utm_source=partner"
+target="_blank" rel="sponsored nofollow noopener">
+30 Tage kostenlos testen ↗
+</a>
+<a class="btn outline" href="#praxistest">
+Zum Praxistest
+</a>
+</div>
+
+<p class="small">
+Werbelink: Bei einem provisionsberechtigten Abschluss kann LAREVO
+eine Provision erhalten. LAREVO berechnet dir dafür keinen Aufpreis.
+</p>
+
+<div>
+<span class="tag">Eigener Praxistest</span>
+<span class="tag">Kostenloser Einstieg</span>
+<span class="tag">Für kleine Unternehmen</span>
+</div>
+
+</div>
+
+<div class="visual">
+<div class="dashboard">
+<div class="dashboard-head">CRM · Beispiel einer Verkaufschance</div>
+<div class="dashboard-body">
+
+<div class="dashboard-label">Verkaufschance</div>
+<h3>Trockenbauprojekt</h3>
+<div class="dashboard-label">Musterbau GmbH · Fiktiver Testkunde</div>
+
+<div class="metrics">
+<div class="metric">
+<span class="dashboard-label">Auftragswert</span>
+<strong>25.000 €</strong>
+</div>
+<div class="metric">
+<span class="dashboard-label">Erwartungswert</span>
+<strong>12.500 €</strong>
+</div>
+</div>
+
+<div class="dashboard-label">
+Abschlusswahrscheinlichkeit: 50 %
+</div>
+
+<div class="pipeline">
+<span class="active">Offen</span>
+<span>Qualifiziert</span>
+<span>Angebot</span>
+<span>Verhandlung</span>
+<span>Gewonnen</span>
+</div>
+
+<div class="task">
+<strong>Nächste Aufgabe</strong><br>
+Angebot erstellen und versenden<br>
+<small>Fälligkeit: 02.12.2026 · 10:00 Uhr</small>
+</div>
+
+</div>
+</div>
+
+<div class="visual-cap">
+LAREVO-Illustration auf Grundlage unseres fiktiven Testprojekts.
+Kein Original-Screenshot der Software.
+</div>
+</div>
+
+</div>
+</section>
+
+
+<section class="section" id="funktionen">
+<div class="wrap">
+
+<div class="eyebrow">Funktionen und Kundennutzen</div>
+<h2>Weniger suchen. Besser organisiert arbeiten.</h2>
+
+<p class="intro">
+Kundeninformationen befinden sich häufig in verschiedenen E-Mails,
+Excel-Listen, Kalendern und persönlichen Notizen.
+Ein CRM-System kann diese Informationen zusammenführen und dabei
+helfen, den Überblick im täglichen Vertrieb zu behalten.
+</p>
+
+<div class="cards">
+
+<article class="card">
+<div class="ico">◎</div>
+<h3>Kundenverwaltung</h3>
+<p>
+Personen, Unternehmen und Ansprechpartner zentral erfassen
+und miteinander verknüpfen.
+</p>
+</article>
+
+<article class="card">
+<div class="ico">▤</div>
+<h3>Gesprächsdokumentation</h3>
+<p>
+Telefonate, Kundenanfragen und wichtige Vereinbarungen
+direkt beim jeweiligen Kontakt dokumentieren.
+</p>
+</article>
+
+<article class="card">
+<div class="ico">✓</div>
+<h3>Aufgaben und Wiedervorlagen</h3>
+<p>
+Anstehende Aufgaben mit Fälligkeit, Uhrzeit und
+Verantwortlichem versehen.
+</p>
+</article>
+
+<article class="card">
+<div class="ico">↗</div>
+<h3>Verkaufschancen</h3>
+<p>
+Potenzielle Aufträge mit Auftragswert, geplantem Abschlussdatum,
+Verkaufsphase und Abschlusswahrscheinlichkeit erfassen.
+</p>
+</article>
+
+<article class="card">
+<div class="ico">€</div>
+<h3>Vertriebsplanung</h3>
+<p>
+Offene Geschäftsmöglichkeiten und deren gewichtete
+Erwartungswerte in einer gemeinsamen Übersicht betrachten.
+</p>
+</article>
+
+<article class="card">
+<div class="ico">⇄</div>
+<h3>Kontaktdaten importieren</h3>
+<p>
+Der Anbieter ermöglicht den Import vorhandener Kontaktdaten,
+beispielsweise aus Excel- oder vCard-Dateien.
+</p>
+</article>
+
+</div>
+</div>
+</section>
+
+
+<section class="section alt" id="praxistest">
+<div class="wrap">
+
+<div class="eyebrow">Unser eigener Praxistest · 29. November 2026</div>
+<h2>So funktioniert CentralStationCRM im Geschäftsalltag.</h2>
+
+<p class="intro">
+Für unseren Test haben wir einen fiktiven Kunden und eine
+konkrete Projektanfrage aus dem Handwerksbereich angelegt.
+Unser Ziel war es, die grundlegenden Vertriebsfunktionen
+ohne vorherige Softwareschulung auszuprobieren.
+</p>
+
+<div class="test-step">
+<div class="step-number">1</div>
+<div>
+<h3>Kundenkontakt anlegen</h3>
+<p>
+Wir haben einen Ansprechpartner mit Firmenzuordnung
+und E-Mail-Adresse erfasst. Die Eingabemaske war übersichtlich
+und der Kontakt ließ sich direkt speichern.
+</p>
+</div>
+</div>
+
+<div class="test-step">
+<div class="step-number">2</div>
+<div>
+<h3>Kundengespräch dokumentieren</h3>
+<p>
+Eine telefonische Projektanfrage wurde als Notiz beim Kontakt
+hinterlegt. Die Gesprächsinformationen erschienen anschließend
+im persönlichen Kontaktverlauf.
+</p>
+</div>
+</div>
+
+<div class="test-step">
+<div class="step-number">3</div>
+<div>
+<h3>Aufgabe und Wiedervorlage erstellen</h3>
+<p>
+Für die Angebotsabgabe haben wir eine Aufgabe mit Datum,
+Uhrzeit und Verantwortlichem angelegt.
+Die Aufgabe war anschließend direkt beim Kunden sichtbar.
+</p>
+</div>
+</div>
+
+<div class="test-step">
+<div class="step-number">4</div>
+<div>
+<h3>Verkaufschance erfassen</h3>
+<p>
+Wir haben ein potenzielles Trockenbauprojekt mit einem
+Auftragswert von 25.000 Euro und einer angenommenen
+Abschlusswahrscheinlichkeit von 50 Prozent angelegt.
+Firma und Ansprechpartner wurden automatisch übernommen.
+</p>
+</div>
+</div>
+
+<div class="test-step">
+<div class="step-number">5</div>
+<div>
+<h3>Vertriebsübersicht prüfen</h3>
+<p>
+Das angelegte Projekt erschien in der Vertriebspipeline.
+CentralStationCRM berechnete aus Auftragswert und
+Abschlusswahrscheinlichkeit automatisch einen
+Erwartungswert von 12.500 Euro.
+</p>
+</div>
+</div>
+
+<div class="notice">
+<strong>Unser Eindruck:</strong>
+Die getesteten grundlegenden Funktionen waren überwiegend
+intuitiv bedienbar. Besonders hilfreich fanden wir die
+Verknüpfung von Kundeninformationen, Aufgaben und Verkaufschancen.
+Ein errechneter Erwartungswert ist jedoch kein gesicherter Umsatz.
+</div>
+
+<div class="notice">
+<strong>Umfang unseres Tests:</strong>
+Wir haben einen grundlegenden Geschäftsablauf im Testzugang
+praktisch durchgeführt. E-Mail-Integration, Datenimport,
+tatsächliche Erinnerungszustellung, mobile Apps und langfristige
+Nutzung wurden nicht getestet. Unsere Einschätzung ist
+kein umfassender Vergleichstest aller CRM-Systeme.
+</div>
+
+<div class="buttons">
+<a class="btn"
+href="https://centralstationcrm.de/?ref=DkiZQMIieDbsmmZgn70W&amp;utm_source=partner"
+target="_blank" rel="sponsored nofollow noopener">
+CentralStationCRM selbst ausprobieren ↗
+</a>
+</div>
+<p class="small">Werbelink / Affiliate-Link</p>
+
+</div>
+</section>
+
+
+<section class="section" id="zielgruppe">
+<div class="wrap">
+
+<div class="eyebrow">Für wen geeignet?</div>
+<h2>Welche Unternehmen profitieren von einem einfachen CRM?</h2>
+
+<p class="intro">
+CentralStationCRM kommt insbesondere für kleinere Unternehmen
+in Betracht, die ihre Kundenbeziehungen und Verkaufsabläufe
+strukturieren möchten, ohne eine umfangreiche Unternehmenssoftware
+einführen zu müssen.
+</p>
+
+<div class="cards">
+
+<article class="card">
+<div class="ico">▣</div>
+<h3>Handwerksbetriebe</h3>
+<p>
+Kundenanfragen erfassen, Angebotsfristen organisieren
+und offene Geschäftsmöglichkeiten verfolgen.
+</p>
+</article>
+
+<article class="card">
+<div class="ico">◎</div>
+<h3>Dienstleistungsunternehmen</h3>
+<p>
+Ansprechpartner, Kundenprojekte, Vereinbarungen
+und regelmäßige Rücksprachen zentral verwalten.
+</p>
+</article>
+
+<article class="card">
+<div class="ico">↗</div>
+<h3>Vertrieb und Handelsunternehmen</h3>
+<p>
+Geschäftskontakte organisieren, Verkaufschancen bewerten
+und den Fortschritt im Vertriebsprozess dokumentieren.
+</p>
+</article>
+
+</div>
+</div>
+</section>
+
+
+<section class="section alt" id="preise">
+<div class="wrap">
+
+<div class="eyebrow">Tarife und Kosten</div>
+<h2>Was kostet CentralStationCRM?</h2>
+
+<p class="intro">
+Die angebotenen Tarife unterscheiden sich insbesondere in der
+Anzahl der Nutzer, Kontakte und dem verfügbaren Dateispeicher.
+Für einen kleinen Kontaktbestand gibt es einen kostenlosen Einstieg.
+</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>Tarif</th>
+<th>Nutzer</th>
+<th>Kontakte</th>
+<th>Dateispeicher</th>
+<th>Preis / Monat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Starter</strong></td>
+<td>3</td>
+<td>200</td>
+<td>100 MB</td>
+<td>0 €</td>
+</tr>
+<tr>
+<td><strong>Team</strong></td>
+<td>3</td>
+<td>3.000</td>
+<td>1 GB</td>
+<td>25 €</td>
+</tr>
+<tr>
+<td><strong>Small Office</strong></td>
+<td>10</td>
+<td>10.000</td>
+<td>3 GB</td>
+<td>79 €</td>
+</tr>
+<tr>
+<td><strong>Business</strong></td>
+<td>20</td>
+<td>20.000</td>
+<td>6 GB</td>
+<td>155 €</td>
+</tr>
+<tr>
+<td><strong>Enterprise</strong></td>
+<td>40</td>
+<td>40.000</td>
+<td>15 GB</td>
+<td>299 €</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p class="price-note">
+Alle kostenpflichtigen Preise verstehen sich netto pro Monat
+zuzüglich gesetzlicher Mehrwertsteuer.
+Stand: 30. November 2026. Quelle:
+<a href="https://centralstationcrm.de/plans"
+target="_blank" rel="noopener">Tarifübersicht des Herstellers</a>.
+Änderungen vorbehalten. Erweiterungen können zusätzliche Kosten verursachen.
+</p>
+
+<div class="split">
+
+<div class="panel">
+<h3>Kostenlos ausprobieren</h3>
+<p>
+Nach Angaben des Herstellers können alle Pakete 30 Tage
+unverbindlich und ohne Eingabe von Zahlungsdaten getestet werden.
+</p>
+<p>
+Ein kostenpflichtiger Vertrag entsteht erst durch die bewusste
+Auswahl eines entsprechenden Tarifs und Hinterlegung der Zahlungsdaten.
+</p>
+</div>
+
+<div class="panel white">
+<h3>Welcher Tarif passt?</h3>
+<p>
+Für Einzelunternehmer mit wenigen Kontakten kann der Starter-Tarif
+ausreichen. Bei größeren Kundenbeständen bieten sich die
+kostenpflichtigen Tarife an.
+</p>
+<p>
+Prüfe vor der Entscheidung, welche Funktionen und Erweiterungen
+du tatsächlich benötigst.
+</p>
+</div>
+
+</div>
+
+<div class="buttons">
+<a class="btn"
+href="https://centralstationcrm.de/?ref=DkiZQMIieDbsmmZgn70W&amp;utm_source=partner"
+target="_blank" rel="sponsored nofollow noopener">
+Aktuelles Angebot ansehen und kostenlos testen ↗
+</a>
+</div>
+<p class="small">Werbelink / Affiliate-Link</p>
+
+</div>
+</section>
+
+
+<section class="section" id="einschaetzung">
+<div class="wrap">
+
+<div class="eyebrow">LAREVO-Einschätzung</div>
+<h2>Vorteile und Nachteile im Überblick.</h2>
+
+<div class="split">
+
+<div class="panel">
+<h3>Das hat uns überzeugt</h3>
+<ul>
+<li>Übersichtliche Hauptnavigation.</li>
+<li>Einfaches Anlegen von Kundenkontakten.</li>
+<li>Zentrale Dokumentation von Gesprächen und Aufgaben.</li>
+<li>Automatische Verknüpfung von Firmen und Ansprechpartnern.</li>
+<li>Visuelle Darstellung der Verkaufschancen.</li>
+<li>Automatische Berechnung gewichteter Auftragswerte.</li>
+<li>Unverbindlicher Test und kostenloser Einstieg laut Anbieter.</li>
+</ul>
+</div>
+
+<div class="panel white">
+<h3>Darauf solltest du achten</h3>
+<ul>
+<li>In unserer Testansicht waren nicht alle Verkaufsphasen gleichzeitig sichtbar. Horizontales Scrollen war erforderlich.</li>
+<li>Die Anzahl der Kontakte, Nutzer und der Speicherplatz sind tarifabhängig begrenzt.</li>
+<li>Erweiterungen können zusätzliche Kosten verursachen.</li>
+<li>Ein CRM ersetzt keine vollständige Buchhaltungs- oder Handwerkersoftware.</li>
+<li>Bestehende Schnittstellen und Datenschutzanforderungen müssen individuell geprüft werden.</li>
+<li>Die Ergebnisse hängen auch von der regelmäßigen Pflege der Kundendaten ab.</li>
+</ul>
+</div>
+
+</div>
+
+<div class="notice">
+<strong>Unser Fazit:</strong>
+CentralStationCRM ist aus unserer Sicht eine interessante Lösung
+für kleine Unternehmen, die Kundenkontakte, Aufgaben und
+Verkaufschancen an einem zentralen Ort organisieren möchten.
+Die grundlegenden Funktionen konnten wir ohne vorherige
+Softwareschulung erfolgreich nutzen. Ob die Software zu deinem
+Unternehmen passt, lässt sich am besten anhand eines eigenen
+Geschäftsvorgangs im kostenlosen Testzugang beurteilen.
+</div>
+
+</div>
+</section>
+
+
+<section class="section alt" id="fragen">
+<div class="wrap">
+
+<div class="eyebrow">Häufige Fragen</div>
+<h2>Was du vor dem Einstieg wissen solltest.</h2>
+
+<div class="faq">
+
+<details>
+<summary>Was ist eine CRM-Software?</summary>
+<p>
+CRM steht für Customer Relationship Management.
+Eine CRM-Software unterstützt Unternehmen bei der Organisation
+von Kundenbeziehungen, Kontakten, Aufgaben und Verkaufschancen.
+</p>
+</details>
+
+<details>
+<summary>Ist CentralStationCRM kostenlos?</summary>
+<p>
+Der Anbieter stellt einen kostenlosen Starter-Tarif für bis zu
+drei Nutzer und 200 Kontakte bereit. Für größere Kontaktbestände
+und zusätzliche Anforderungen stehen kostenpflichtige Tarife
+zur Verfügung.
+</p>
+</details>
+
+<details>
+<summary>Muss ich den kostenlosen Test kündigen?</summary>
+<p>
+Nein. Nach Angaben des Herstellers entsteht nach Ablauf des
+30-tägigen Tests nicht automatisch ein kostenpflichtiger Vertrag.
+Ein kostenpflichtiges Paket muss bewusst ausgewählt werden.
+</p>
+</details>
+
+<details>
+<summary>Eignet sich CentralStationCRM für Handwerksbetriebe?</summary>
+<p>
+Für die Verwaltung von Kundenanfragen, Ansprechpartnern,
+Angebotsfristen und potenziellen Aufträgen kann die Software
+eine sinnvolle Ergänzung sein. Eine vollständige Branchenlösung
+für Kalkulation, Materialverwaltung und Rechnungsstellung
+ersetzt sie nicht.
+</p>
+</details>
+
+<details>
+<summary>Kann ich bestehende Excel-Kontakte übernehmen?</summary>
+<p>
+Der Anbieter stellt einen Importassistenten für Kontaktdaten
+zur Verfügung. Diese Funktion wurde in unserem Praxistest
+nicht separat überprüft.
+</p>
+</details>
+
+<details>
+<summary>Wo werden die Kundendaten gespeichert?</summary>
+<p>
+Nach Angaben des Herstellers werden Kundendaten und Anhänge
+in Deutschland gespeichert. Die konkrete datenschutzrechtliche
+Eignung und die vertraglichen Anforderungen sollten Unternehmen
+vor der produktiven Nutzung selbst prüfen.
+</p>
+</details>
+
+<details>
+<summary>Was unterscheidet CentralStationCRM von systeme.io?</summary>
+<p>
+CentralStationCRM konzentriert sich auf Kundenbeziehungen,
+Kontaktverwaltung und Vertriebsorganisation.
+systeme.io richtet sich stärker an Online-Marketing,
+Landingpages, E-Mail-Marketing und digitale Verkaufsprozesse.
+Beide Anwendungen verfolgen unterschiedliche Schwerpunkte.
+</p>
+<p>
+<a href="systeme-io.html">Hier findest du unsere Einordnung von systeme.io.</a>
+</p>
+</details>
+
+<details>
+<summary>Verdient LAREVO an dieser Empfehlung?</summary>
+<p>
+Ja. Die entsprechend gekennzeichneten Links zum Anbieter
+sind Affiliate-Links. Bei einem provisionsberechtigten Abschluss
+kann LAREVO eine Provision erhalten.
+Diese Vergütung wird bei unserer redaktionellen Einschätzung
+transparent offengelegt.
+</p>
+</details>
+
+</div>
+</div>
+</section>
+
+
+<section class="cta">
+<div class="wrap">
+
+<div class="eyebrow">Jetzt selbst ausprobieren</div>
+
+<h2>Mehr Überblick über deine Kunden und offenen Aufträge.</h2>
+
+<p>
+Teste CentralStationCRM anhand eines eigenen Geschäftsablaufs
+und entscheide anschließend, ob die Software zu deinem
+Unternehmen passt.
+</p>
+
+<a class="btn"
+href="https://centralstationcrm.de/?ref=DkiZQMIieDbsmmZgn70W&amp;utm_source=partner"
+target="_blank" rel="sponsored nofollow noopener">
+CentralStationCRM 30 Tage kostenlos testen ↗
+</a>
+
+<div class="small">
+Affiliate-Link · Unverbindlicher Test laut Anbieter · Keine Zahlungsdaten erforderlich
+</div>
+
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<div class="wrap footer-flex">
+<div>© 2026 LAREVO · Orientierung und Empfehlungen</div>
+<div>
+<a href="index.html">Zur Startseite</a> ·
+<a href="systeme-io.html">systeme.io</a> ·
+<a href="mailto:heto.ct@icloud.com">Kontakt</a> ·
+<a href="impressum.html">Impressum</a> ·
+<a href="datenschutz.html">Datenschutz</a>
+</div>
+</div>
+</footer>
+
+</body>
+</html>
